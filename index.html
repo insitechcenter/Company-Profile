@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insitech | Solusi Konsultansi Data, Edukasi, Matematika & Tugas Akhir</title>
+    <meta name="description" content="Insitech adalah penyedia jasa konsultansi berbasis data, analisis kuantitatif, data entry terstruktur, konsultasi pendidikan, pengajaran matematika, dan konsultasi bimbingan tugas akhir (Online & Offline).">
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome untuk Ikon Profesional -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Konfigurasi Tailwind & Design Tokens Insitech -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        insitech: {
+                            navy: '#1C4A7E',
+                            teal: '#0F9D9A',
+                            slate: '#345674',
+                            dark: '#0F172A',
+                            light: '#F8FAFC',
+                            tint: '#EFF6FF',
+                            tealTint: '#F0FDFA'
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(28, 74, 126, 0.08)',
+                        'card': '0 4px 20px -2px rgba(28, 74, 126, 0.06)',
+                        'glow': '0 0 25px rgba(15, 157, 154, 0.25)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Pola latar belakang titik analitik halus */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(28, 74, 126, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* Gradasi utama sesuai logo Insitech */
+        .bg-insitech-gradient {
+            background: linear-gradient(135deg, #1C4A7E 0%, #0F9D9A 100%);
+        }
+
+        .text-insitech-gradient {
+            background: linear-gradient(135deg, #1C4A7E 0%, #0F9D9A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Animasi halus untuk transisi tab dan elemen */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+
+        /* Kustomisasi scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F8FAFC;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #345674;
+        }
+    </style>
+</head>
+<body class="bg-insitech-light text-slate-800 font-sans antialiased selection:bg-insitech-teal selection:text-white">
+
+    <!-- ==================== NAVBAR (STICKY) ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo SVG Presisi Sesuai Identitas INSITECH -->
+                <a href="#beranda" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <defs>
+                                <linearGradient id="insitechGradHeader" x1="15" y1="105" x2="105" y2="15" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#1C4A7E"/>
+                                    <stop offset="55%" stop-color="#15738C"/>
+                                    <stop offset="100%" stop-color="#0F9D9A"/>
+                                </linearGradient>
+                            </defs>
+                            <path d="M97.5 47C101.8 57.5 101.2 69.8 95.2 80.2C84.2 99.3 59.8 105.8 40.7 94.8C21.6 83.8 15.1 59.4 26.1 40.3C37.1 21.2 61.5 14.7 80.6 25.7" stroke="url(#insitechGradHeader)" stroke-width="5.5" stroke-linecap="round"/>
+                            <line x1="34" y1="38" x2="50" y2="33" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="50" y1="33" x2="62" y2="21" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="50" y1="33" x2="43" y2="49" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="50" y1="33" x2="74" y2="37" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="62" y1="21" x2="74" y2="37" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="74" y1="37" x2="86" y2="33" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="43" y1="49" x2="34" y2="62" stroke="url(#insitechGradHeader)" stroke-width="2.5"/>
+                            <circle cx="34" cy="38" r="4.5" fill="url(#insitechGradHeader)"/>
+                            <circle cx="50" cy="33" r="5" fill="url(#insitechGradHeader)"/>
+                            <circle cx="62" cy="21" r="4" fill="url(#insitechGradHeader)"/>
+                            <circle cx="43" cy="49" r="4.5" fill="url(#insitechGradHeader)"/>
+                            <circle cx="74" cy="37" r="5" fill="url(#insitechGradHeader)"/>
+                            <line x1="34" y1="88" x2="46" y2="76" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="46" y1="76" x2="60" y2="99" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="46" y1="76" x2="80" y2="83" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="60" y1="99" x2="60" y2="63" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="60" y1="99" x2="80" y2="83" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="80" y1="83" x2="91" y2="63" stroke="url(#insitechGradHeader)" stroke-width="3"/>
+                            <line x1="80" y1="83" x2="75" y2="54" stroke="url(#insitechGradHeader)" stroke-width="2.5"/>
+                            <line x1="91" y1="63" x2="91" y2="43" stroke="url(#insitechGradHeader)" stroke-width="2.5"/>
+                            <circle cx="80" cy="83" r="4.5" fill="url(#insitechGradHeader)"/>
+                            <circle cx="91" cy="63" r="4.5" fill="url(#insitechGradHeader)"/>
+                            <path d="M27 77 L46 58 L54 66 L73 47 L81 55 L97 34" stroke="url(#insitechGradHeader)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M84 31 L101 29 L99 46" stroke="url(#insitechGradHeader)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-extrabold tracking-wider text-insitech-slate leading-none">INSITECH</span>
+                        <span class="text-[10px] font-mono font-medium tracking-widest text-insitech-teal uppercase mt-1">Data & Education Insight</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center space-x-7">
+                    <a href="#beranda" class="nav-link text-sm font-semibold text-slate-600 hover:text-insitech-navy transition-colors">Beranda</a>
+                    <a href="#layanan" class="nav-link text-sm font-semibold text-slate-600 hover:text-insitech-navy transition-colors">Layanan</a>
+                    <a href="#portofolio" class="nav-link text-sm font-semibold text-slate-600 hover:text-insitech-navy transition-colors">Portofolio</a>
+                    <a href="#tentang" class="nav-link text-sm font-semibold text-slate-600 hover:text-insitech-navy transition-colors">Tentang Kami</a>
+                    <a href="#kontak" class="nav-link text-sm font-semibold text-slate-600 hover:text-insitech-navy transition-colors">Kontak</a>
+                </nav>
+
+                <!-- Tombol CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#kontak" onclick="prefillBooking('Konsultasi Umum', 'Fleksibel')" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-insitech-gradient text-white text-sm font-semibold shadow-md hover:shadow-glow hover:-translate-y-0.5 transition-all duration-200">
+                        <span>Konsultasi Sekarang</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#beranda" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-insitech-navy">Beranda</a>
+            <a href="#layanan" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-insitech-navy">Layanan (5 Pilar)</a>
+            <a href="#portofolio" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-insitech-navy">Portofolio & Studi Kasus</a>
+            <a href="#tentang" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-insitech-navy">Tentang Insitech</a>
+            <a href="#kontak" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-insitech-navy">Kontak & Pemesanan</a>
+            <div class="pt-2">
+                <a href="#kontak" onclick="prefillBooking('Konsultasi Umum', 'Fleksibel')" class="mobile-nav-link flex justify-center items-center gap-2 w-full px-5 py-3 rounded-xl bg-insitech-gradient text-white text-sm font-semibold shadow-md">
+                    <span>Konsultasi Sekarang</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== A. HERO SECTION (BERANDA) ==================== -->
+        <section id="beranda" class="relative overflow-hidden bg-white bg-grid-pattern pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-slate-200/60">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-insitech-teal/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute top-1/2 -left-24 w-80 h-80 bg-insitech-navy/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-insitech-tint border border-insitech-navy/15 text-insitech-navy text-xs font-mono font-semibold">
+                            <span class="w-2 h-2 rounded-full bg-insitech-teal animate-pulse"></span>
+                            <span>ANALITIK KUANTITATIF &bull; EDUKASI TERSTRUKTUR</span>
+                        </div>
+                        
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-[1.18] tracking-tight">
+                            Transformasi Data & Logika Menjadi <span class="text-insitech-gradient">Keputusan & Pemahaman</span> yang Presisi
+                        </h1>
+                        
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                            Insitech menghadirkan solusi konsultansi berbasis data, perapihan data terstruktur, pendampingan kurikulum pendidikan, pengajaran matematika sistematis, serta konsultasi bimbingan tugas akhir—tersedia secara fleksibel melalui layanan <strong class="text-slate-800 font-semibold">Online</strong> maupun <strong class="text-slate-800 font-semibold">Offline</strong>.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                            <a href="#kontak" onclick="prefillBooking('Konsultasi Umum', 'Fleksibel')" class="inline-flex justify-center items-center gap-2.5 px-7 py-3.5 rounded-xl bg-insitech-gradient text-white font-semibold text-base shadow-lg hover:shadow-glow hover:-translate-y-0.5 transition-all duration-200">
+                                <span>Konsultasi Sekarang</span>
+                                <i class="fa-solid fa-paper-plane text-sm"></i>
+                            </a>
+                            <a href="#layanan" class="inline-flex justify-center items-center gap-2.5 px-7 py-3.5 rounded-xl bg-white text-insitech-slate border border-slate-300 font-semibold text-base hover:border-insitech-navy hover:bg-slate-50 transition-all duration-200">
+                                <span>Lihat Layanan</span>
+                                <i class="fa-solid fa-layer-group text-sm text-insitech-teal"></i>
+                            </a>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 max-w-xl">
+                            <div>
+                                <div class="font-mono text-xl sm:text-2xl font-bold text-insitech-navy">5 Pilar</div>
+                                <div class="text-xs sm:text-sm text-slate-500 mt-0.5">Solusi Terintegrasi</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-xl sm:text-2xl font-bold text-insitech-teal">99.8%</div>
+                                <div class="text-xs sm:text-sm text-slate-500 mt-0.5">Standar Validasi Data</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-xl sm:text-2xl font-bold text-insitech-slate">100%</div>
+                                <div class="text-xs sm:text-sm text-slate-500 mt-0.5">Pendekatan Terukur</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5">
+                        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 sm:p-6 relative">
+                            <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-100">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-rose-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                                    <span class="ml-2 font-mono text-xs text-slate-400">insitech_analytics_v2.5</span>
+                                </div>
+                                <span class="px-2.5 py-0.5 rounded-md bg-insitech-tealTint text-insitech-teal font-mono text-[11px] font-semibold">LIVE MODEL</span>
+                            </div>
+
+                            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100 mb-4">
+                                <div class="flex justify-between items-center mb-3">
+                                    <div>
+                                        <p class="text-xs font-medium text-slate-500">Indeks Efisiensi & Capaian Belajar</p>
+                                        <p id="hero-metric-value" class="font-mono text-xl font-bold text-insitech-navy">+42.8% <span class="text-xs font-normal text-emerald-600">&#9650; Optimal</span></p>
+                                    </div>
+                                    <div class="flex gap-1 bg-white p-1 rounded-lg border border-slate-200">
+                                        <button type="button" onclick="switchHeroChart('bisnis')" id="btn-hero-bisnis" class="px-2.5 py-1 rounded text-xs font-semibold bg-insitech-navy text-white transition">Bisnis</button>
+                                        <button type="button" onclick="switchHeroChart('akademik')" id="btn-hero-akademik" class="px-2.5 py-1 rounded text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">Akademik</button>
+                                    </div>
+                                </div>
+
+                                <div class="h-36 w-full relative">
+                                    <svg id="hero-svg-chart" viewBox="0 0 320 110" class="w-full h-full overflow-visible">
+                                        <defs>
+                                            <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                                                <stop offset="0%" stop-color="#0F9D9A" stop-opacity="0.3"/>
+                                                <stop offset="100%" stop-color="#1C4A7E" stop-opacity="0.0"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <line x1="0" y1="25" x2="320" y2="25" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+                                        <line x1="0" y1="60" x2="320" y2="60" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+                                        <line x1="0" y1="95" x2="320" y2="95" stroke="#E2E8F0"/>
+                                        <path id="hero-chart-area" d="M 10 90 L 70 72 L 130 78 L 190 48 L 250 35 L 310 15 L 310 95 L 10 95 Z" fill="url(#areaGrad)" class="transition-all duration-500"/>
+                                        <path id="hero-chart-line" d="M 10 90 L 70 72 L 130 78 L 190 48 L 250 35 L 310 15" fill="none" stroke="#1C4A7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="transition-all duration-500"/>
+                                        <circle id="node-1" cx="10" cy="90" r="4" fill="#1C4A7E"/>
+                                        <circle id="node-2" cx="70" cy="72" r="4" fill="#1C4A7E"/>
+                                        <circle id="node-3" cx="130" cy="78" r="4" fill="#15738C"/>
+                                        <circle id="node-4" cx="190" cy="48" r="4.5" fill="#0F9D9A"/>
+                                        <circle id="node-5" cx="250" cy="35" r="4.5" fill="#0F9D9A"/>
+                                        <circle id="node-6" cx="310" cy="15" r="5.5" fill="#0F9D9A" stroke="#FFFFFF" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="p-3.5 rounded-xl bg-insitech-tint/60 border border-insitech-navy/10">
+                                    <div class="flex items-center gap-2 text-insitech-navy mb-1">
+                                        <i class="fa-solid fa-database text-xs"></i>
+                                        <span class="text-xs font-bold">Struktur Data</span>
+                                    </div>
+                                    <p class="text-[11px] text-slate-600 leading-snug">Cleaning, validasi & dashboard interaktif siap keputusan.</p>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-insitech-tealTint/70 border border-insitech-teal/15">
+                                    <div class="flex items-center gap-2 text-insitech-teal mb-1">
+                                        <i class="fa-solid fa-square-root-variable text-xs"></i>
+                                        <span class="text-xs font-bold">Pedagogi & Tugas Akhir</span>
+                                    </div>
+                                    <p class="text-[11px] text-slate-600 leading-snug">Modul kurikulum, matematika & bimbingan riset terstruktur.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== RINGKASAN 5 PILAR LAYANAN ==================== -->
+        <section class="py-16 lg:py-24 bg-insitech-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <span class="font-mono text-xs font-semibold uppercase tracking-widest text-insitech-teal">Cakupan Kompetensi</span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-2">Lima Pilar Layanan Utama Insitech</h2>
+                    <p class="text-slate-600 mt-3 text-sm sm:text-base">Dirancang untuk menjembatani kebutuhan analitik kuantitatif bagi dunia usaha serta kejelasan metodologi pembelajaran dan riset bagi dunia akademik.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:shadow-soft hover:border-insitech-teal/40 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-insitech-tint text-insitech-navy flex items-center justify-center text-xl group-hover:bg-insitech-navy group-hover:text-white transition-colors">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-insitech-slate font-mono text-[11px] font-semibold">Online & Offline</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Konsultan Pendidikan</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Pendampingan program belajar, penyusunan kurikulum/modul ajar, evaluasi hasil belajar, serta strategi pembelajaran berbasis data.
+                            </p>
+                        </div>
+                        <button onclick="selectServiceTab('pendidikan')" class="inline-flex items-center gap-2 text-sm font-semibold text-insitech-navy group-hover:text-insitech-teal transition-colors pt-2 border-t border-slate-100">
+                            <span>Pelajari Detail</span>
+                            <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:shadow-soft hover:border-insitech-teal/40 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-insitech-tealTint text-insitech-teal flex items-center justify-center text-xl group-hover:bg-insitech-teal group-hover:text-white transition-colors">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-insitech-slate font-mono text-[11px] font-semibold">Online & Offline</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Analisis Data</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Pengolahan, pembersihan (cleaning), pemodelan kuantitatif, serta visualisasi dashboard & laporan analitik untuk keputusan strategis.
+                            </p>
+                        </div>
+                        <button onclick="selectServiceTab('analisis')" class="inline-flex items-center gap-2 text-sm font-semibold text-insitech-navy group-hover:text-insitech-teal transition-colors pt-2 border-t border-slate-100">
+                            <span>Pelajari Detail</span>
+                            <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:shadow-soft hover:border-insitech-teal/40 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-insitech-tint text-insitech-navy flex items-center justify-center text-xl group-hover:bg-insitech-navy group-hover:text-white transition-colors">
+                                    <i class="fa-solid fa-table-cells"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-insitech-tealTint text-insitech-teal font-mono text-[11px] font-semibold">Online</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Data Entry</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Input, standarisasi format, validasi silang, dan perapihan data ke dalam spreadsheet atau database dengan tingkat ketelitian tinggi.
+                            </p>
+                        </div>
+                        <button onclick="selectServiceTab('dataentry')" class="inline-flex items-center gap-2 text-sm font-semibold text-insitech-navy group-hover:text-insitech-teal transition-colors pt-2 border-t border-slate-100">
+                            <span>Pelajari Detail</span>
+                            <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:shadow-soft hover:border-insitech-teal/40 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-insitech-tealTint text-insitech-teal flex items-center justify-center text-xl group-hover:bg-insitech-teal group-hover:text-white transition-colors">
+                                    <i class="fa-solid fa-calculator"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-insitech-slate font-mono text-[11px] font-semibold">Online & Offline</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Pengajaran Matematika</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Bimbingan privat & kelompok dari konsep dasar, kalkulus, statistika, metode numerik, hingga pemodelan matematis terapan.
+                            </p>
+                        </div>
+                        <button onclick="selectServiceTab('matematika')" class="inline-flex items-center gap-2 text-sm font-semibold text-insitech-navy group-hover:text-insitech-teal transition-colors pt-2 border-t border-slate-100">
+                            <span>Pelajari Detail</span>
+                            <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:shadow-soft hover:border-insitech-teal/40 transition-all duration-300 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-insitech-tint text-insitech-navy flex items-center justify-center text-xl group-hover:bg-insitech-navy group-hover:text-white transition-colors">
+                                    <i class="fa-solid fa-book-open-reader"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-insitech-slate font-mono text-[11px] font-semibold">Online & Offline</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Konsultasi Bimbingan Tugas Akhir</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Pendampingan terarah untuk penyusunan struktur proposal/skripsi/tesis, perumusan metodologi kuantitatif & pemodelan matematis, pengolahan serta interpretasi hasil analisis data, hingga simulasi presentasi dan kesiapan sidang secara etis dan sistematis.
+                            </p>
+                        </div>
+                        <button onclick="selectServiceTab('tugasakhir')" class="inline-flex items-center gap-2 text-sm font-semibold text-insitech-navy group-hover:text-insitech-teal transition-colors pt-2 border-t border-slate-100">
+                            <span>Pelajari Detail</span>
+                            <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== KEUNGGULAN INSITECH (VALUE PROPOSITION) ==================== -->
+        <section class="py-16 lg:py-20 bg-white border-y border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-5 space-y-4">
+                        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-insitech-teal">Mengapa Memilih Insitech</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+                            Kombinasi Ketajaman Kuantitatif & Kejelasan Komunikasi
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            Banyak data berhenti sekadar menjadi angka mentah tanpa makna, dan banyak materi matematika maupun penyusunan tugas akhir terasa berat tanpa pendampingan metodologis yang runtut. Insitech hadir membantu secara sistematis.
+                        </p>
+                        <div class="pt-2">
+                            <a href="#tentang" class="inline-flex items-center gap-2 text-sm font-bold text-insitech-navy hover:text-insitech-teal transition-colors">
+                                <span>Kenali Filosofi Kerja Kami</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="w-10 h-10 rounded-xl bg-insitech-navy text-white flex items-center justify-center mb-3.5">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base mb-1.5">Berbasis Logika & Data</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Setiap rekomendasi bisnis, evaluasi akademik, maupun struktur riset bertumpu pada bukti empiris dan penalaran yang valid.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="w-10 h-10 rounded-xl bg-insitech-teal text-white flex items-center justify-center mb-3.5">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base mb-1.5">Presisi & Validasi Tinggi</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Proses audit berlapis pada tahap data entry, pengolahan statistik, hingga verifikasi model memastikan akurasi tinggi.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="w-10 h-10 rounded-xl bg-insitech-slate text-white flex items-center justify-center mb-3.5">
+                                <i class="fa-solid fa-comments"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base mb-1.5">Komunikasi Mudah Dipahami</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Insight analitik kompleks, konsep kalkulus, maupun metodologi tugas akhir diterjemahkan menjadi bahasa yang runtut dan jelas.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="w-10 h-10 rounded-xl bg-insitech-gradient text-white flex items-center justify-center mb-3.5">
+                                <i class="fa-solid fa-sliders"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base mb-1.5">Solusi Disesuaikan (Tailored)</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Pendampingan, format dashboard, serta mode pelaksanaan (Online/Offline) disesuaikan penuh dengan kebutuhan dan target Anda.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== B. HALAMAN / BAGIAN LAYANAN MENDALAM ==================== -->
+        <section id="layanan" class="py-16 lg:py-24 bg-insitech-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="font-mono text-xs font-semibold uppercase tracking-widest text-insitech-teal">Detail Layanan & Metodologi</span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-2">Eksplorasi Skema Kerja Insitech</h2>
+                    <p class="text-slate-600 mt-3 text-sm sm:text-base">Pilih salah satu pilar layanan di bawah untuk melihat ruang lingkup kerja, alur proses, target luaran (deliverables), serta skema Online & Offline.</p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8" role="tablist">
+                    <button onclick="switchServiceDetail('pendidikan')" id="tab-pendidikan" class="service-tab-btn px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm transition-all bg-insitech-navy text-white shadow-md">
+                        <i class="fa-solid fa-graduation-cap mr-2"></i>Konsultan Pendidikan
+                    </button>
+                    <button onclick="switchServiceDetail('analisis')" id="tab-analisis" class="service-tab-btn px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm transition-all bg-white text-slate-600 border border-slate-200 hover:border-insitech-navy">
+                        <i class="fa-solid fa-chart-line mr-2"></i>Analisis Data
+                    </button>
+                    <button onclick="switchServiceDetail('dataentry')" id="tab-dataentry" class="service-tab-btn px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm transition-all bg-white text-slate-600 border border-slate-200 hover:border-insitech-navy">
+                        <i class="fa-solid fa-table-cells mr-2"></i>Data Entry
+                    </button>
+                    <button onclick="switchServiceDetail('matematika')" id="tab-matematika" class="service-tab-btn px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm transition-all bg-white text-slate-600 border border-slate-200 hover:border-insitech-navy">
+                        <i class="fa-solid fa-calculator mr-2"></i>Pengajaran Matematika
+                    </button>
+                    <button onclick="switchServiceDetail('tugasakhir')" id="tab-tugasakhir" class="service-tab-btn px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm transition-all bg-white text-slate-600 border border-slate-200 hover:border-insitech-navy">
+                        <i class="fa-solid fa-book-open-reader mr-2"></i>Konsultasi Bimbingan Tugas Akhir
+                    </button>
+                </div>
+
+                <div id="service-detail-container" class="bg-white rounded-3xl border border-slate-200/90 shadow-soft p-6 sm:p-8 lg:p-10 animate-fade-in"></div>
+
+                <!-- FAQ Interaktif (Accordion) -->
+                <div class="max-w-4xl mx-auto mt-16">
+                    <div class="text-center mb-8">
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900">Pertanyaan yang Sering Diajukan (FAQ)</h3>
+                        <p class="text-sm text-slate-500 mt-1">Informasi seputar durasi pengerjaan, penjadwalan kelas, revisi, dan kerahasiaan data.</p>
+                    </div>
+
+                    <div class="space-y-3" id="faq-container">
+                        <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden">
+                            <button onclick="toggleFaq(1)" class="w-full flex justify-between items-center p-5 text-left font-semibold text-slate-900 hover:bg-slate-50 transition">
+                                <span>1. Berapa lama estimasi pengerjaan proyek Analisis Data atau Data Entry?</span>
+                                <i id="faq-icon-1" class="fa-solid fa-chevron-down text-insitech-teal text-sm transition-transform duration-200"></i>
+                            </button>
+                            <div id="faq-content-1" class="hidden px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-3 leading-relaxed">
+                                Durasi pengerjaan bergantung pada volume data dan tingkat kompleksitas analisis. Untuk perapihan/data entry skala kecil-menengah umumnya selesai dalam <strong>1–3 hari kerja</strong>, sedangkan proyek analisis data komprehensif dan pembuatan dashboard interaktif berkisar antara <strong>4–10 hari kerja</strong>. Estimasi pasti disepakati di awal sebelum proyek berjalan.
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden">
+                            <button onclick="toggleFaq(2)" class="w-full flex justify-between items-center p-5 text-left font-semibold text-slate-900 hover:bg-slate-50 transition">
+                                <span>2. Bagaimana sistem booking jadwal dan wilayah jangkauan untuk layanan Offline?</span>
+                                <i id="faq-icon-2" class="fa-solid fa-chevron-down text-insitech-teal text-sm transition-transform duration-200"></i>
+                            </button>
+                            <div id="faq-content-2" class="hidden px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-3 leading-relaxed">
+                                Jadwal kelas matematika, sesi konsultasi bimbingan tugas akhir, maupun pertemuan offline dapat dipesan minimal H-2 melalui formulir pemesanan atau WhatsApp resmi kami. Layanan tatap muka (Offline) tersedia sesuai kesepakatan lokasi, sementara layanan Online menjangkau seluruh Indonesia dan luar negeri melalui Zoom/Google Meet dengan papan tulis digital interaktif.
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden">
+                            <button onclick="toggleFaq(3)" class="w-full flex justify-between items-center p-5 text-left font-semibold text-slate-900 hover:bg-slate-50 transition">
+                                <span>3. Apakah tersedia sesi revisi atau pendampingan setelah laporan/dashboard diserahkan?</span>
+                                <i id="faq-icon-3" class="fa-solid fa-chevron-down text-insitech-teal text-sm transition-transform duration-200"></i>
+                            </button>
+                            <div id="faq-content-3" class="hidden px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-3 leading-relaxed">
+                                Ya. Setiap deliverables Analisis Data, Data Entry, maupun penyusunan modul pendidikan dilengkapi dengan <strong>maksimal 2 kali revisi minor gratis</strong> serta 1 sesi presentasi/walkthrough agar tim Anda memahami cara membaca hasil analisis atau mengoperasikan dashboard secara mandiri.
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden">
+                            <button onclick="toggleFaq(4)" class="w-full flex justify-between items-center p-5 text-left font-semibold text-slate-900 hover:bg-slate-50 transition">
+                                <span>4. Bagaimana Insitech menjamin kerahasiaan data perusahaan maupun identitas peserta?</span>
+                                <i id="faq-icon-4" class="fa-solid fa-chevron-down text-insitech-teal text-sm transition-transform duration-200"></i>
+                            </button>
+                            <div id="faq-content-4" class="hidden px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-3 leading-relaxed">
+                                Kerahasiaan data adalah prioritas mutlak kami. Seluruh dataset mentah, laporan keuangan/operasional UMKM, draf riset, maupun perkembangan akademik peserta dijaga secara ketat (tersedia perjanjian kerahasiaan / NDA bila diperlukan) dan tidak pernah dipublikasikan tanpa izin serta anonimisasi menyeluruh.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== C. PORTOFOLIO & STUDI KASUS ==================== -->
+        <section id="portofolio" class="py-16 lg:py-24 bg-white border-t border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                    <div>
+                        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-insitech-teal">Rekam Jejak & Studi Kasus</span>
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-2">Portofolio Solusi Terukur</h2>
+                        <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-2xl">
+                            Contoh implementasi nyata di bidang analitik bisnis, perapihan basis data, bimbingan tugas akhir, dan edukasi. <span class="italic text-slate-500">(Identitas & angka sensitif klien telah disamarkan demi menjaga privasi).</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-8">
+                    <button onclick="filterPortfolio('all')" data-filter="all" class="portfolio-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-insitech-navy text-white transition">Semua Proyek</button>
+                    <button onclick="filterPortfolio('analisis')" data-filter="analisis" class="portfolio-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Analisis Data & Dashboard</button>
+                    <button onclick="filterPortfolio('pendidikan')" data-filter="pendidikan" class="portfolio-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Konsultasi Pendidikan & Modul</button>
+                    <button onclick="filterPortfolio('dataentry')" data-filter="dataentry" class="portfolio-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Data Entry & Validasi</button>
+                    <button onclick="filterPortfolio('matematika')" data-filter="matematika" class="portfolio-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Bimbingan Matematika</button>
+                    <button onclick="filterPortfolio('tugasakhir')" data-filter="tugasakhir" class="portfolio-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Bimbingan Tugas Akhir</button>
+                </div>
+
+                <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- ==================== D. TENTANG INSITECH (ABOUT) & TAHAPAN KERJA ==================== -->
+        <section id="tentang" class="py-16 lg:py-24 bg-insitech-light border-t border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-6 space-y-6">
+                        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-insitech-teal">Tentang Insitech</span>
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 leading-tight">
+                            Menjembatani Ketajaman Kuantitatif dan Kejelasan Pedagogi
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            <strong>Insitech</strong> lahir dari pemahaman bahwa kemajuan organisasi maupun individu sangat ditentukan oleh dua hal: kemampuan membaca pola dari data secara objektif dan kemampuan menguasai fondasi logika matematis secara terstruktur.
+                        </p>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            Sebagai mitra konsultansi dan edukasi, kami menggabungkan metodologi analisis data modern dengan pendekatan pengajaran yang sabar, sistematis, dan berorientasi pada pemecahan masalah nyata—baik di ruang kelas, ruang pendampingan riset, maupun ruang pengambilan keputusan.
+                        </p>
+
+                        <div class="space-y-3 pt-2">
+                            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                                <div class="w-8 h-8 rounded-lg bg-insitech-tint text-insitech-navy flex items-center justify-center font-mono font-bold text-sm flex-shrink-0 mt-0.5">01</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">Ketelitian Data (Data Rigor)</h4>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Menghindari asumsi tanpa dasar melalui proses pembersihan, validasi, dan verifikasi kuantitatif yang disiplin.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                                <div class="w-8 h-8 rounded-lg bg-insitech-tealTint text-insitech-teal flex items-center justify-center font-mono font-bold text-sm flex-shrink-0 mt-0.5">02</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">Kejelasan Konsep Matematis</h4>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Mengutamakan pemahaman akar konsep ("mengapa rumus bekerja") dibandingkan sekadar hafalan mekanis.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                                <div class="w-8 h-8 rounded-lg bg-slate-100 text-insitech-slate flex items-center justify-center font-mono font-bold text-sm flex-shrink-0 mt-0.5">03</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">Kebermanfaatan Praktis</h4>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Setiap output—baik dashboard, database, modul belajar, maupun arahan tugas akhir—mudah digunakan secara berkelanjutan.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="bg-white rounded-3xl border border-slate-200/90 shadow-soft p-6 sm:p-8">
+                            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Siapa yang Kami Dampingi?</h3>
+                            <p class="text-sm text-slate-500 mb-5">Layanan Insitech dirancang adaptif untuk berbagai kebutuhan:</p>
+
+                            <div class="space-y-3.5">
+                                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/60 hover:border-insitech-navy/30 transition">
+                                    <div class="flex items-center gap-3 mb-1">
+                                        <span class="w-8 h-8 rounded-xl bg-insitech-navy text-white flex items-center justify-center text-xs"><i class="fa-solid fa-user-graduate"></i></span>
+                                        <h4 class="font-bold text-slate-900 text-sm">Pelajar, Mahasiswa & Penyusun Tugas Akhir</h4>
+                                    </div>
+                                    <p class="text-xs text-slate-600 pl-11">Bimbingan matematika dasar hingga komputasi, pemodelan/olah data penelitian, dan konsultasi bimbingan tugas akhir (Online & Offline).</p>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/60 hover:border-insitech-teal/30 transition">
+                                    <div class="flex items-center gap-3 mb-1">
+                                        <span class="w-8 h-8 rounded-xl bg-insitech-teal text-white flex items-center justify-center text-xs"><i class="fa-solid fa-briefcase"></i></span>
+                                        <h4 class="font-bold text-slate-900 text-sm">UMKM, Perusahaan & Organisasi</h4>
+                                    </div>
+                                    <p class="text-xs text-slate-600 pl-11">Analisis tren penjualan, pembuatan dashboard Excel/BI, otomasi pelaporan rutin, dan riset kuantitatif pendukung keputusan.</p>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/60 hover:border-insitech-navy/30 transition">
+                                    <div class="flex items-center gap-3 mb-1">
+                                        <span class="w-8 h-8 rounded-xl bg-insitech-slate text-white flex items-center justify-center text-xs"><i class="fa-solid fa-school"></i></span>
+                                        <h4 class="font-bold text-slate-900 text-sm">Institusi Pendidikan & Pengelola Program</h4>
+                                    </div>
+                                    <p class="text-xs text-slate-600 pl-11">Konsultasi kurikulum, penyusunan modul ajar terstruktur, evaluasi hasil belajar, dan pelatihan literasi numerasi/data.</p>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/60 hover:border-insitech-teal/30 transition">
+                                    <div class="flex items-center gap-3 mb-1">
+                                        <span class="w-8 h-8 rounded-xl bg-insitech-gradient text-white flex items-center justify-center text-xs"><i class="fa-solid fa-folder-tree"></i></span>
+                                        <h4 class="font-bold text-slate-900 text-sm">Klien Kebutuhan Data Terstruktur</h4>
+                                    </div>
+                                    <p class="text-xs text-slate-600 pl-11">Digitalisasi arsip, standarisasi database, pembersihan duplikasi, serta validasi data siap olah dengan akurasi tinggi.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-3xl border border-slate-200/90 shadow-card p-6">
+                            <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-insitech-navy mb-3">Tahapan Pengerjaan Terstruktur</h4>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+                                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                                    <span class="font-mono font-bold text-insitech-teal">1. Pemetaan</span>
+                                    <p class="text-slate-600 mt-1">Identifikasi tujuan, ruang lingkup, & target waktu.</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                                    <span class="font-mono font-bold text-insitech-navy">2. Rancangan</span>
+                                    <p class="text-slate-600 mt-1">Penyusunan struktur model, modul, atau jadwal sesi.</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                                    <span class="font-mono font-bold text-insitech-teal">3. Eksekusi</span>
+                                    <p class="text-slate-600 mt-1">Proses analisis, validasi data, atau bimbingan aktif.</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                                    <span class="font-mono font-bold text-insitech-navy">4. Penyerahan</span>
+                                    <p class="text-slate-600 mt-1">Review hasil, revisi minor, & serah terima luaran.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== E. KONTAK & PEMESANAN (BOOKING) ==================== -->
+        <section id="kontak" class="py-16 lg:py-24 bg-white border-t border-slate-200/80 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white rounded-3xl border border-slate-200/90 shadow-soft overflow-hidden">
+                    <div class="grid grid-cols-1 lg:grid-cols-12">
+                        <!-- Kolom Kiri: Info Kontak & Akses Cepat -->
+                        <div class="lg:col-span-5 bg-insitech-gradient text-white p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+                            <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+                            
+                            <div class="space-y-6 relative z-10">
+                                <span class="inline-block px-3 py-1 rounded-full bg-white/15 font-mono text-xs font-semibold">GERBANG KONSULTASI</span>
+                                <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight">
+                                    Diskusikan Kebutuhan Data, Tugas Akhir, atau Jadwal Kelas Anda
+                                </h2>
+                                <p class="text-white/90 text-sm leading-relaxed">
+                                    Isi formulir di samping dan pilih kanal pengiriman yang paling nyaman bagi Anda—baik langsung ke WhatsApp maupun email resmi Insitech.
+                                </p>
+
+                                <div class="space-y-4 pt-4">
+                                    <a href="https://wa.me/6285767013926" target="_blank" rel="noopener noreferrer" class="flex items-start gap-3.5 group">
+                                        <div class="w-10 h-10 rounded-xl bg-white/15 group-hover:bg-white/25 flex items-center justify-center flex-shrink-0 transition">
+                                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs text-white/75 font-mono">Kanal Konsultasi</div>
+                                            <div class="font-semibold text-sm sm:text-base group-hover:underline">WhatsApp Resmi Insitech</div>
+                                        </div>
+                                    </a>
+
+                                    <a href="mailto:insitech.center@gmail.com" class="flex items-start gap-3.5 group">
+                                        <div class="w-10 h-10 rounded-xl bg-white/15 group-hover:bg-white/25 flex items-center justify-center flex-shrink-0 transition">
+                                            <i class="fa-solid fa-envelope text-base"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs text-white/75 font-mono">Email Resmi</div>
+                                            <div class="font-semibold text-sm sm:text-base group-hover:underline">insitech.center@gmail.com</div>
+                                        </div>
+                                    </a>
+
+                                    <div class="flex items-start gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-white/15 flex items-center justify-center flex-shrink-0">
+                                            <i class="fa-solid fa-location-dot text-base"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs text-white/75 font-mono">Cakupan Layanan</div>
+                                            <div class="font-semibold text-sm sm:text-base">Online (Nasional) & Offline (Sesuai Kesepakatan)</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="pt-8 mt-8 border-t border-white/20 relative z-10">
+                                <div class="flex items-center gap-2 text-xs text-white/85">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                    <span>Seluruh informasi dan dataset awal dijamin kerahasiaannya.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Kolom Kanan: Formulir Interaktif -->
+                        <div class="lg:col-span-7 p-8 sm:p-10">
+                            <form id="booking-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="input-nama" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Nama Lengkap / Instansi *</label>
+                                        <input type="text" id="input-nama" required placeholder="Contoh: Budi Santoso / CV Maju Jaya" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-insitech-navy focus:ring-2 focus:ring-insitech-navy/15 transition">
+                                    </div>
+                                    <div>
+                                        <label for="input-kontak" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Nomor WhatsApp / Email *</label>
+                                        <input type="text" id="input-kontak" required placeholder="Contoh: 0857xxxx atau nama@email.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-insitech-navy focus:ring-2 focus:ring-insitech-navy/15 transition">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="input-layanan" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Pilar Layanan *</label>
+                                        <select id="input-layanan" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-insitech-navy focus:ring-2 focus:ring-insitech-navy/15 transition">
+                                            <option value="Konsultan Pendidikan">1. Konsultan Pendidikan</option>
+                                            <option value="Analisis Data">2. Analisis Data & Dashboard</option>
+                                            <option value="Data Entry">3. Data Entry & Validasi</option>
+                                            <option value="Pengajaran Matematika">4. Pengajaran Matematika</option>
+                                            <option value="Konsultasi Bimbingan Tugas Akhir">5. Konsultasi Bimbingan Tugas Akhir</option>
+                                            <option value="Konsultasi Umum">Konsultasi Kombinasi / Umum</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="input-mode" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Mode Pelaksanaan *</label>
+                                        <select id="input-mode" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-insitech-navy focus:ring-2 focus:ring-insitech-navy/15 transition">
+                                            <option value="Online">Online (Daring / Remote)</option>
+                                            <option value="Offline">Offline (Tatap Muka)</option>
+                                            <option value="Fleksibel">Fleksibel (Diskusikan Opsi Terbaik)</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="input-kebutuhan" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Ringkasan Kebutuhan / Topik *</label>
+                                    <textarea id="input-kebutuhan" rows="4" required placeholder="Jelaskan singkat kebutuhan Anda (misal: pembuatan dashboard penjualan Excel, bimbingan kalkulus, konsultasi tugas akhir, atau perapihan data)..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-insitech-navy focus:ring-2 focus:ring-insitech-navy/15 transition"></textarea>
+                                </div>
+
+                                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                                    <button type="button" onclick="sendToWhatsApp()" class="flex-1 inline-flex justify-center items-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-md transition">
+                                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                                        <span>Kirim Langsung ke WhatsApp</span>
+                                    </button>
+                                    <button type="submit" class="flex-1 inline-flex justify-center items-center gap-2 px-5 py-3.5 rounded-xl bg-insitech-navy hover:bg-insitech-slate text-white font-semibold text-sm shadow-md transition">
+                                        <i class="fa-solid fa-envelope text-sm"></i>
+                                        <span>Kirim via Email Resmi</span>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Notifikasi Sukses Submit Form -->
+                            <div id="form-success-banner" class="hidden mt-5 p-4 rounded-2xl bg-insitech-tealTint border border-insitech-teal/30 text-slate-800 animate-fade-in">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-circle-check text-insitech-teal text-xl mt-0.5"></i>
+                                    <div>
+                                        <h4 class="font-bold text-sm text-insitech-navy">Permintaan Konsultasi Diproses!</h4>
+                                        <p class="text-xs text-slate-600 mt-1">Detail konsultasi Anda telah diproses. Jika jendela email tidak terbuka otomatis, silakan kirim langsung ke <strong class="text-slate-800">insitech.center@gmail.com</strong> atau melalui kanal WhatsApp resmi kami.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-slate-900 text-slate-300 pt-14 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-slate-800">
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-white rounded-xl p-1.5 flex items-center justify-center">
+                            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                                <defs>
+                                    <linearGradient id="insitechGradFooter" x1="15" y1="105" x2="105" y2="15" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#1C4A7E"/>
+                                        <stop offset="100%" stop-color="#0F9D9A"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M97.5 47C101.8 57.5 101.2 69.8 95.2 80.2C84.2 99.3 59.8 105.8 40.7 94.8C21.6 83.8 15.1 59.4 26.1 40.3C37.1 21.2 61.5 14.7 80.6 25.7" stroke="url(#insitechGradFooter)" stroke-width="6.5" stroke-linecap="round"/>
+                                <circle cx="50" cy="33" r="5.5" fill="url(#insitechGradFooter)"/>
+                                <circle cx="74" cy="37" r="5.5" fill="url(#insitechGradFooter)"/>
+                                <circle cx="80" cy="83" r="5.5" fill="url(#insitechGradFooter)"/>
+                                <path d="M27 77 L46 58 L54 66 L73 47 L81 55 L97 34" stroke="url(#insitechGradFooter)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M84 31 L101 29 L99 46" stroke="url(#insitechGradFooter)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-extrabold tracking-wider text-white">INSITECH</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+                        Penyedia jasa konsultansi dan solusi berbasis data serta edukasi. Menggabungkan ketajaman analisis kuantitatif dengan pendekatan pengajaran terstruktur (Online & Offline).
+                    </p>
+                    <div class="space-y-1.5 text-xs text-slate-400 pt-1">
+                        <div><i class="fa-solid fa-envelope text-insitech-teal mr-2"></i><a href="mailto:insitech.center@gmail.com" class="hover:text-white transition">insitech.center@gmail.com</a></div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Navigasi</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#beranda" class="hover:text-insitech-teal transition">Beranda</a></li>
+                        <li><a href="#layanan" class="hover:text-insitech-teal transition">Layanan & Metodologi</a></li>
+                        <li><a href="#portofolio" class="hover:text-insitech-teal transition">Portofolio & Studi Kasus</a></li>
+                        <li><a href="#tentang" class="hover:text-insitech-teal transition">Tentang Insitech</a></li>
+                        <li><a href="#kontak" class="hover:text-insitech-teal transition">Kontak & Pemesanan</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-4 space-y-3">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Pilar Layanan</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#layanan" onclick="selectServiceTab('pendidikan')" class="hover:text-insitech-teal transition">Konsultan Pendidikan (Online & Offline)</a></li>
+                        <li><a href="#layanan" onclick="selectServiceTab('analisis')" class="hover:text-insitech-teal transition">Analisis Data & Dashboard (Online & Offline)</a></li>
+                        <li><a href="#layanan" onclick="selectServiceTab('dataentry')" class="hover:text-insitech-teal transition">Data Entry & Validasi (Online)</a></li>
+                        <li><a href="#layanan" onclick="selectServiceTab('matematika')" class="hover:text-insitech-teal transition">Pengajaran Matematika (Online & Offline)</a></li>
+                        <li><a href="#layanan" onclick="selectServiceTab('tugasakhir')" class="hover:text-insitech-teal transition">Konsultasi Bimbingan Tugas Akhir (Online & Offline)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Insitech Indonesia. Seluruh hak cipta dilindungi.</p>
+                <div class="flex items-center gap-6">
+                    <button onclick="openPrivacyModal()" class="hover:text-white underline underline-offset-4 transition">Kebijakan Privasi & Kerahasiaan Data</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL DETAIL STUDI KASUS ==================== -->
+    <div id="case-study-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 animate-fade-in">
+            <div class="p-6 sm:p-8">
+                <div class="flex justify-between items-start gap-4 pb-4 border-b border-slate-100">
+                    <div>
+                        <span id="modal-cs-badge" class="inline-block px-3 py-1 rounded-full bg-insitech-tint text-insitech-navy font-mono text-xs font-semibold mb-2">KATEGORI</span>
+                        <h3 id="modal-cs-title" class="text-xl sm:text-2xl font-extrabold text-slate-900">Judul Studi Kasus</h3>
+                    </div>
+                    <button type="button" onclick="closeCaseModal()" aria-label="Tutup Modal" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <div class="space-y-5 mt-5">
+                    <div>
+                        <h4 class="font-mono text-xs font-bold uppercase text-slate-400 mb-1">Latar Belakang Masalah</h4>
+                        <p id="modal-cs-problem" class="text-sm text-slate-700 leading-relaxed"></p>
+                    </div>
+                    <div>
+                        <h4 class="font-mono text-xs font-bold uppercase text-slate-400 mb-1">Pendekatan & Solusi Insitech</h4>
+                        <p id="modal-cs-solution" class="text-sm text-slate-700 leading-relaxed"></p>
+                    </div>
+                    <div class="bg-insitech-tealTint/60 rounded-2xl p-4 border border-insitech-teal/20">
+                        <h4 class="font-mono text-xs font-bold uppercase text-insitech-teal mb-2">Dampak & Hasil Terukur</h4>
+                        <ul id="modal-cs-results" class="space-y-1.5 text-sm text-slate-800 font-medium"></ul>
+                    </div>
+                    <p class="text-[11px] text-slate-400 italic">
+                        *Catatan Privasi: Identitas klien dan angka operasional sensitif telah disesuaikan untuk menjaga kerahasiaan mitra Insitech.
+                    </p>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-100 flex justify-end gap-3">
+                    <button type="button" onclick="closeCaseModal()" class="px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-600 hover:bg-slate-50 transition">Tutup</button>
+                    <a href="#kontak" id="modal-cs-cta" onclick="closeCaseModal()" class="px-5 py-2.5 rounded-xl bg-insitech-gradient text-white text-sm font-semibold shadow hover:opacity-95 transition">Konsultasikan Serupa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL KEBIJAKAN PRIVASI ==================== -->
+    <div id="privacy-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-xl w-full max-h-[85vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8 animate-fade-in">
+            <div class="flex justify-between items-center pb-4 border-b border-slate-100">
+                <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-insitech-teal"></i>
+                    <span>Kebijakan Privasi & Kerahasiaan</span>
+                </h3>
+                <button type="button" onclick="closePrivacyModal()" aria-label="Tutup Privasi" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="space-y-3 mt-4 text-sm text-slate-600 leading-relaxed">
+                <p><strong>1. Perlindungan Data Klien, Peserta & Mahasiswa:</strong> Insitech berkomitmen menjaga kerahasiaan informasi kontak, data bisnis, maupun topik/naskah tugas akhir yang dikonsultasikan.</p>
+                <p><strong>2. Penggunaan Data Terbatas:</strong> Data hanya digunakan untuk keperluan rekap tindak lanjut layanan, analisis data, penyusunan materi, dan pendampingan sesuai kesepakatan.</p>
+                <p><strong>3. Anonimisasi Portofolio:</strong> Setiap studi kasus yang ditampilkan pada situs resmi Insitech telah disamarkan identitas dan angka sensitifnya.</p>
+            </div>
+            <div class="mt-6 flex justify-end">
+                <button type="button" onclick="closePrivacyModal()" class="px-5 py-2.5 rounded-xl bg-insitech-navy text-white text-sm font-semibold">Saya Mengerti</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast-notification" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-xl border border-slate-700 flex items-center gap-3 text-sm animate-fade-in">
+        <i class="fa-solid fa-circle-check text-insitech-teal text-base"></i>
+        <span id="toast-message">Notifikasi</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIVITAS ==================== -->
+    <script>
+        const INSITECH_CONTACT = {
+            whatsappNumber: "6285767013926",
+            emailAddress: "insitech.center@gmail.com",
+            appsScriptWebAppUrl: ""
+        };
+
+        const servicesData = {
+            pendidikan: {
+                title: "Konsultan Pendidikan",
+                badge: "Online & Offline",
+                serviceSelectValue: "Konsultan Pendidikan",
+                subtitle: "Pendampingan program belajar, penyusunan kurikulum/modul ajar, dan evaluasi hasil belajar berbasis data.",
+                scope: [
+                    "Audit & pemetaan capaian akademik siswa/peserta didik secara kuantitatif.",
+                    "Penyusunan silabus, modul ajar terstruktur, serta bank soal bertingkat.",
+                    "Desain rubrik evaluasi dan instrumen asesmen diagnostik.",
+                    "Pendampingan strategi peningkatan literasi numerasi bagi pengelola program."
+                ],
+                steps: [
+                    { num: "01", title: "Diagnostik Kebutuhan", desc: "Pemetaan profil peserta didik dan target kurikulum institusi." },
+                    { num: "02", title: "Perancangan Struktur", desc: "Penyusunan kerangka modul, alur materi, dan indikator evaluasi." },
+                    { num: "03", title: "Validasi & Implementasi", desc: "Finalisasi perangkat ajar serta pendampingan pelaksanaan." }
+                ],
+                deliverables: [
+                    "Dokumen Kurikulum / Silabus Terstruktur (PDF & Editable)",
+                    "Modul Ajar & Lembar Kerja Sistematis",
+                    "Laporan Evaluasi Skor & Rekomendasi Strategis"
+                ],
+                modes: {
+                    online: "Sesi koordinasi via Zoom/Meet, kolaborasi dokumen cloud, dan analisis skor jarak jauh.",
+                    offline: "Kunjungan observasi program, workshop pengajar, dan pendampingan tatap muka."
+                }
+            },
+            analisis: {
+                title: "Analisis Data & Dashboard",
+                badge: "Online & Offline",
+                serviceSelectValue: "Analisis Data",
+                subtitle: "Pengolahan, pembersihan (cleaning), pemodelan kuantitatif, dan visualisasi dashboard interaktif untuk keputusan bisnis/riset.",
+                scope: [
+                    "Data cleaning, penanganan missing values, dan normalisasi dataset mentah.",
+                    "Analisis deskriptif, tren penjualan, segmentasi pelanggan, dan uji hipotesis riset.",
+                    "Pembuatan dashboard interaktif (Microsoft Excel, Google Looker Studio, atau Power BI).",
+                    "Penyusunan executive summary berisi temuan kunci dan rekomendasi aksi."
+                ],
+                steps: [
+                    { num: "01", title: "Inspeksi & Cleaning", desc: "Audit kualitas data mentah dan standarisasi struktur variabel." },
+                    { num: "02", title: "Pemodelan & Eksplorasi", desc: "Perhitungan statistik, analisis korelasi, dan pemetaan pola." },
+                    { num: "03", title: "Visualisasi & Insight", desc: "Perakitan dashboard dinamis beserta sesi paparan hasil." }
+                ],
+                deliverables: [
+                    "Dataset Bersih (Clean Master Data)",
+                    "File Dashboard Interaktif Siap Pakai (Excel / Looker Studio)",
+                    "Laporan Analitik & Rekomendasi Keputusan (PDF/Slide)"
+                ],
+                modes: {
+                    online: "Transfer data terenkripsi, progres berkala, dan presentasi hasil via video conference.",
+                    offline: "Sesi pengumpulan kebutuhan (discovery) dan presentasi langsung di lokasi klien."
+                }
+            },
+            dataentry: {
+                title: "Data Entry & Validasi Terstruktur",
+                badge: "Online",
+                serviceSelectValue: "Data Entry",
+                subtitle: "Input, standarisasi format, validasi silang, dan perapihan data ke dalam spreadsheet atau database dengan ketelitian tinggi.",
+                scope: [
+                    "Digitalisasi dokumen fisik/PDF/gambar ke dalam tabel Excel, CSV, atau Google Sheets.",
+                    "Standarisasi penulisan (tanggal, kode SKU, nama entitas, kategori, dan format angka).",
+                    "Deteksi dan penghapusan entri ganda (deduplication) serta pengecekan konsistensi.",
+                    "Penerapan aturan Data Validation agar spreadsheet siap diolah tim Anda."
+                ],
+                steps: [
+                    { num: "01", title: "Penetapan Skema", desc: "Menyepakati struktur kolom, tipe data, dan aturan penamaan." },
+                    { num: "02", title: "Input & Standarisasi", desc: "Proses entri sistematis dengan rumus kontrol otomatis." },
+                    { num: "03", title: "Quality Assurance", desc: "Audit silang acak dan verifikasi kelengkapan 100% baris data." }
+                ],
+                deliverables: [
+                    "Database Terstruktur (.xlsx / .csv / Google Sheets)",
+                    "Log Audit Perubahan & Ringkasan Validasi Data",
+                    "Template Input Standar untuk Penggunaan Lanjutan"
+                ],
+                modes: {
+                    online: "Pengerjaan remote cepat dengan pembaruan progres harian dan serah terima file aman.",
+                    offline: "Tersedia pengiriman dokumen fisik sesuai kesepakatan bila sumber data berupa arsip cetak."
+                }
+            },
+            matematika: {
+                title: "Pengajaran Matematika",
+                badge: "Online & Offline",
+                serviceSelectValue: "Pengajaran Matematika",
+                subtitle: "Bimbingan matematika privat maupun kelompok kecil yang menekankan pemahaman konsep mendasar hingga aplikasi komputasi.",
+                scope: [
+                    "Matematika Sekolah (SMP/SMA): Aljabar, Geometri, Trigonometri, Peluang, & Persiapan Ujian.",
+                    "Matematika Perguruan Tinggi: Kalkulus Diferensial/Integral, Aljabar Linear, & Statistika Dasar.",
+                    "Matematika Lanjut & Komputasi: Metode Numerik, Persamaan Diferensial, & Pemodelan Matematis.",
+                    "Latihan soal terstruktur dengan pendekatan step-by-step tanpa sekadar menghafal rumus."
+                ],
+                steps: [
+                    { num: "01", title: "Pemetaan Konsep Awal", desc: "Mengidentifikasi topik prioritas dan celah pemahaman peserta." },
+                    { num: "02", title: "Sesi Belajar Interaktif", desc: "Bedah konsep visual, penurunan rumus, dan latihan terbimbing." },
+                    { num: "03", title: "Evaluasi Berkala", desc: "Ringkasan catatan materi dan umpan balik perkembangan belajar." }
+                ],
+                deliverables: [
+                    "Catatan Materi & Pembahasan Soal Digital (PDF) Tiap Sesi",
+                    "Lembar Latihan Mandiri Terkurasi",
+                    "Laporan Perkembangan Pemahaman Peserta"
+                ],
+                modes: {
+                    online: "Menggunakan papan tulis digital interaktif via Zoom/Google Meet dengan catatan/ringkasan PDF.",
+                    offline: "Les privat atau kelompok kecil tatap muka di lokasi yang disepakati."
+                }
+            },
+            tugasakhir: {
+                title: "Konsultasi Bimbingan Tugas Akhir",
+                badge: "Online & Offline",
+                serviceSelectValue: "Konsultasi Bimbingan Tugas Akhir",
+                subtitle: "Pendampingan terstruktur penyusunan proposal, metodologi kuantitatif/matematis, olah & interpretasi data, serta persiapan sidang.",
+                scope: [
+                    "Penyusunan kerangka pikir, rumusan masalah, dan struktur bab tugas akhir.",
+                    "Penentuan metode analisis kuantitatif, statistik, atau pemodelan matematis yang tepat sasaran.",
+                    "Pendampingan pembersihan data, pengujian hipotesis, pembacaan output, dan interpretasi hasil.",
+                    "Review alur narasi, konsistensi tabel/grafik, serta latihan tanya-jawab menjelang sidang."
+                ],
+                steps: [
+                    { num: "01", title: "Bedah Topik & Kerangka", desc: "Menyelaraskan rumusan masalah, variabel/model, dan alur bab." },
+                    { num: "02", title: "Metodologi & Olah Data", desc: "Pendampingan pengolahan data/model serta verifikasi ketepatan metode." },
+                    { num: "03", title: "Interpretasi & Sidang", desc: "Penyusunan pembahasan terstruktur dan simulasi argumentasi akademik." }
+                ],
+                deliverables: [
+                    "Peta Alur & Catatan Evaluasi Per Bab / Sesi Bimbingan",
+                    "Panduan Validasi Metode & Interpretasi Hasil Analisis",
+                    "Ringkasan Poin Kunci & Antisipasi Pertanyaan Sidang"
+                ],
+                modes: {
+                    online: "Sesi bimbingan via Zoom/Google Meet dengan screen sharing draf, data, dan papan tulis digital.",
+                    offline: "Pertemuan bimbingan tatap muka terjadwal sesuai kesepakatan waktu dan tempat."
+                }
+            }
+        };
+
+        const portfolioData = [
+            {
+                id: 1,
+                category: "analisis",
+                categoryLabel: "Analisis Data & Dashboard",
+                title: "Dashboard Otomatisasi Penjualan & Margin UMKM Distribusi",
+                metric: "+34% Efisiensi Stok",
+                summary: "Mengintegrasikan 18 bulan data transaksi mentah menjadi dashboard Excel interaktif untuk memantau produk terlaris dan rasio perputaran stok.",
+                problem: "Klien memiliki ribuan baris catatan transaksi harian di beberapa lembar terpisah sehingga kesulitan mengetahui produk dengan margin bersih tertinggi serta sering mengalami kelebihan stok.",
+                solution: "Insitech melakukan pembersihan data (data cleaning), membangun relasi tabel otomatis, dan merancang dashboard visual interaktif dengan filter periode dan kategori.",
+                results: [
+                    "Waktu rekapitulasi laporan bulanan terpangkas drastis dari hitungan hari menjadi beberapa menit.",
+                    "Teridentifikasi SKU dengan perputaran lambat untuk segera dilakukan penyesuaian strategi promosi.",
+                    "Tingkat akurasi pencatatan margin meningkat signifikan."
+                ],
+                chartBars: [35, 48, 52, 68, 82, 95]
+            },
+            {
+                id: 2,
+                category: "pendidikan",
+                categoryLabel: "Konsultasi Pendidikan & Modul",
+                title: "Perancangan Modul Numerasi & Sistem Evaluasi Diagnostik",
+                metric: "+28.5% Rata-rata Skor",
+                summary: "Penyusunan kurikulum pendampingan literasi numerasi berbasis pemetaan tingkat kesulitan soal untuk lembaga bimbingan belajar.",
+                problem: "Peserta didik memiliki latar belakang pemahaman dasar yang sangat beragam, sementara materi ajar yang digunakan masih bersifat seragam tanpa pemetaan diagnostik awal.",
+                solution: "Menyusun tes diagnostik awal terkalibrasi, membagi alur belajar ke dalam tingkatan penguasaan konsep, serta merancang modul latihan bertahap bagi pengajar.",
+                results: [
+                    "Peningkatan rata-rata skor evaluasi peserta sebesar 28,5% dalam satu periode program.",
+                    "Pengajar memiliki panduan rubrik penilaian yang objektif dan seragam.",
+                    "Evaluasi perkembangan belajar lebih terukur secara kuantitatif."
+                ],
+                chartBars: [42, 45, 58, 66, 79, 88]
+            },
+            {
+                id: 3,
+                category: "dataentry",
+                categoryLabel: "Data Entry & Validasi",
+                title: "Standarisasi & Migrasi 12.000+ Entri Basis Data Katalog",
+                metric: "99.9% Akurasi Validasi",
+                summary: "Digitalisasi, pembersihan duplikasi, dan standarisasi format ribuan data katalog produk dan mitra dari berbagai dokumen arsip.",
+                problem: "Data mitra dan inventaris tersebar dalam format PDF, formulir pemindaian, dan spreadsheet lama dengan penamaan yang tidak konsisten.",
+                solution: "Membangun skema baku penamaan (naming convention), melakukan entri terstruktur, serta menjalankan pengecekan duplikasi dan validasi format.",
+                results: [
+                    "12.400+ baris data berhasil dirapikan dan divalidasi dalam waktu terukur.",
+                    "Ditemukan dan dibersihkan ratusan entri duplikat yang sebelumnya menghambat pelaporan.",
+                    "Database siap langsung diunggah ke sistem manajemen inventaris klien."
+                ],
+                chartBars: [60, 75, 85, 92, 98, 100]
+            },
+            {
+                id: 4,
+                category: "matematika",
+                categoryLabel: "Bimbingan Matematika",
+                title: "Program Intensif Kalkulus & Metode Numerik Mahasiswa Teknik",
+                metric: "Indeks Nilai A / AB",
+                summary: "Pendampingan intensif pemahaman konsep limit, turunan, integral multivariabel, hingga implementasi algoritma numerik.",
+                problem: "Mahasiswa mengalami kesulitan menghubungkan teori kalkulus abstrak dengan penerapannya pada persoalan metode numerik dan pemodelan teknik.",
+                solution: "Menyelenggarakan sesi bimbingan online interaktif secara berkala dengan pendekatan visualisasi grafik fungsi dan latihan penurunan langkah demi langkah.",
+                results: [
+                    "Peserta mampu menyelesaikan proyek pemodelan numerik dengan alur yang runtut.",
+                    "Peningkatan signifikan dari nilai evaluasi tengah semester ke indeks akhir A/AB.",
+                    "Tersusun rangkuman modul catatan pribadi yang sistematis."
+                ],
+                chartBars: [40, 55, 65, 78, 86, 94]
+            },
+            {
+                id: 5,
+                category: "tugasakhir",
+                categoryLabel: "Konsultasi Bimbingan Tugas Akhir",
+                title: "Pendampingan Metodologi & Pemodelan Kuantitatif Tugas Akhir",
+                metric: "Lulus Tepat Waktu",
+                summary: "Bimbingan penyusunan kerangka analisis kuantitatif, pengolahan variabel penelitian, serta persiapan presentasi dan sidang tugas akhir.",
+                problem: "Mahasiswa menghadapi kendala dalam merumuskan model analisis yang sesuai dengan data penelitian serta menginterpretasikan hasil uji statistik secara tepat.",
+                solution: "Melakukan sesi konsultasi terarah untuk menyelaraskan rumusan masalah, memvalidasi alur pengolahan data, menyusun interpretasi hasil, dan menyimulasikan sesi tanya-jawab sidang.",
+                results: [
+                    "Struktur analisis dan interpretasi hasil tersusun konsisten dengan rumusan masalah.",
+                    "Peserta lebih siap menjelaskan asumsi model dan implikasi hasil saat sidang.",
+                    "Penyelesaian draf tugas akhir berjalan lebih terukur dan terarah."
+                ],
+                chartBars: [38, 54, 68, 79, 90, 96]
+            },
+            {
+                id: 6,
+                category: "analisis",
+                categoryLabel: "Analisis Data & Dashboard",
+                title: "Analisis Survei Kepuasan & Pemetaan Perilaku Pelanggan Jasa",
+                metric: "1.500+ Responden Terolah",
+                summary: "Pengolahan data kuesioner, uji validitas/reliabilitas, serta pemetaan prioritas perbaikan layanan menggunakan matriks kuadran.",
+                problem: "Organisasi mengumpulkan ribuan respons survei namun belum memiliki kerangka kuantitatif untuk menentukan aspek layanan mana yang paling mendesak diperbaiki.",
+                solution: "Melakukan pembersihan respons tidak valid, pengujian statistik, dan analisis prioritas dalam bentuk visual yang mudah dibaca manajemen.",
+                results: [
+                    "Terpetakan indikator utama yang berada pada kuadran prioritas perbaikan.",
+                    "Laporan eksekutif digunakan langsung sebagai dasar penyusunan rencana kerja.",
+                    "Menghemat waktu pengolahan tim internal secara signifikan."
+                ],
+                chartBars: [50, 62, 70, 75, 85, 92]
+            }
+        ];
+
+        function switchServiceDetail(key) {
+            const data = servicesData[key];
+            if (!data) return;
+
+            document.querySelectorAll('.service-tab-btn').forEach(btn => {
+                btn.classList.remove('bg-insitech-navy', 'text-white', 'shadow-md');
+                btn.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+            });
+            const activeBtn = document.getElementById(`tab-${key}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                activeBtn.classList.add('bg-insitech-navy', 'text-white', 'shadow-md');
+            }
+
+            const container = document.getElementById('service-detail-container');
+            container.innerHTML = `
+                <div class="animate-fade-in">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-insitech-tealTint text-insitech-teal font-mono text-xs font-semibold mb-2">
+                                <i class="fa-solid fa-circle-dot text-[10px]"></i>
+                                <span>Mode: ${data.badge}</span>
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">${data.title}</h3>
+                            <p class="text-slate-600 text-sm sm:text-base mt-1.5 max-w-3xl">${data.subtitle}</p>
+                        </div>
+                        <div class="flex-shrink-0">
+                            <a href="#kontak" onclick="prefillBooking('${data.serviceSelectValue}', 'Fleksibel')" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-insitech-gradient text-white font-semibold text-sm shadow-md hover:shadow-glow transition">
+                                <span>Pesan Layanan Ini</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-8">
+                        <div class="lg:col-span-6 space-y-4">
+                            <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-insitech-navy flex items-center gap-2">
+                                <i class="fa-solid fa-list-check text-insitech-teal"></i>
+                                <span>Ruang Lingkup Kerja (Scope)</span>
+                            </h4>
+                            <ul class="space-y-3">
+                                ${data.scope.map(item => `
+                                    <li class="flex items-start gap-3 text-sm text-slate-700 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                                        <i class="fa-solid fa-check text-insitech-teal mt-1 flex-shrink-0"></i>
+                                        <span>${item}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+
+                        <div class="lg:col-span-6 space-y-6">
+                            <div>
+                                <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-insitech-navy flex items-center gap-2 mb-3">
+                                    <i class="fa-solid fa-diagram-project text-insitech-teal"></i>
+                                    <span>Alur Proses Pengerjaan</span>
+                                </h4>
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                    ${data.steps.map(step => `
+                                        <div class="p-3.5 rounded-xl bg-insitech-tint/50 border border-insitech-navy/10">
+                                            <span class="font-mono text-xs font-bold text-insitech-teal">${step.num}</span>
+                                            <h5 class="font-bold text-slate-900 text-sm mt-1">${step.title}</h5>
+                                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">${step.desc}</p>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+
+                            <div>
+                                <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-insitech-navy flex items-center gap-2 mb-3">
+                                    <i class="fa-solid fa-box-open text-insitech-teal"></i>
+                                    <span>Target Luaran (Deliverables)</span>
+                                </h4>
+                                <div class="flex flex-wrap gap-2">
+                                    ${data.deliverables.map(del => `
+                                        <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 shadow-sm">
+                                            <i class="fa-solid fa-file-circle-check text-insitech-navy mr-1.5"></i>${del}
+                                        </span>
+                                    `).join('')}
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <div class="text-xs font-bold text-insitech-navy mb-1"><i class="fa-solid fa-laptop mr-1.5 text-insitech-teal"></i>Skema Online</div>
+                                    <p class="text-xs text-slate-600 leading-relaxed">${data.modes.online}</p>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <div class="text-xs font-bold text-insitech-navy mb-1"><i class="fa-solid fa-handshake mr-1.5 text-insitech-teal"></i>Skema Offline</div>
+                                    <p class="text-xs text-slate-600 leading-relaxed">${data.modes.offline}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function selectServiceTab(key) {
+            switchServiceDetail(key);
+            const el = document.getElementById('layanan');
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function renderPortfolio(filter = 'all') {
+            const grid = document.getElementById('portfolio-grid');
+            const filtered = filter === 'all' 
+                ? portfolioData 
+                : portfolioData.filter(item => item.category === filter);
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between hover:bg-white hover:shadow-soft hover:border-insitech-teal/40 transition-all duration-300 animate-fade-in">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-lg bg-insitech-tint text-insitech-navy font-mono text-[11px] font-semibold">${item.categoryLabel}</span>
+                            <span class="font-mono text-xs font-bold text-insitech-teal bg-insitech-tealTint px-2.5 py-1 rounded-lg">${item.metric}</span>
+                        </div>
+
+                        <div class="bg-white rounded-xl p-3.5 border border-slate-200/70 mb-4">
+                            <div class="flex items-end justify-between h-16 gap-1.5 px-1">
+                                ${item.chartBars.map((val, idx) => `
+                                    <div class="w-full bg-slate-100 rounded-t-md h-full flex items-end overflow-hidden">
+                                        <div style="height: ${val}%" class="w-full rounded-t-md ${idx >= 4 ? 'bg-insitech-teal' : 'bg-insitech-navy/80'} transition-all duration-500"></div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                            <div class="flex justify-between text-[10px] font-mono text-slate-400 mt-1.5 px-1">
+                                <span>Baseline</span>
+                                <span>Tahap Evaluasi</span>
+                                <span class="text-insitech-teal font-semibold">Optimal</span>
+                            </div>
+                        </div>
+
+                        <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2">${item.title}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">${item.summary}</p>
+                    </div>
+
+                    <button onclick="openCaseModal(${item.id})" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-300 text-insitech-navy font-semibold text-xs sm:text-sm hover:bg-insitech-navy hover:text-white hover:border-insitech-navy transition flex items-center justify-center gap-2">
+                        <span>Lihat Detail Studi Kasus</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function filterPortfolio(category) {
+            document.querySelectorAll('.portfolio-filter-btn').forEach(btn => {
+                btn.classList.remove('bg-insitech-navy', 'text-white');
+                btn.classList.add('bg-slate-100', 'text-slate-600');
+            });
+            const activeBtn = document.querySelector(`.portfolio-filter-btn[data-filter="${category}"]`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-slate-100', 'text-slate-600');
+                activeBtn.classList.add('bg-insitech-navy', 'text-white');
+            }
+            renderPortfolio(category);
+        }
+
+        function openCaseModal(id) {
+            const item = portfolioData.find(p => p.id === id);
+            if (!item) return;
+
+            document.getElementById('modal-cs-badge').textContent = `${item.categoryLabel} • ${item.metric}`;
+            document.getElementById('modal-cs-title').textContent = item.title;
+            document.getElementById('modal-cs-problem').textContent = item.problem;
+            document.getElementById('modal-cs-solution').textContent = item.solution;
+            document.getElementById('modal-cs-results').innerHTML = item.results.map(r => `
+                <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-insitech-teal mt-1 text-xs"></i>
+                    <span>${r}</span>
+                </li>
+            `).join('');
+
+            const ctaBtn = document.getElementById('modal-cs-cta');
+            ctaBtn.onclick = function() {
+                closeCaseModal();
+                prefillBooking(item.categoryLabel.split('&')[0].trim(), 'Fleksibel');
+            };
+
+            document.getElementById('case-study-modal').classList.remove('hidden');
+        }
+
+        function closeCaseModal() {
+            document.getElementById('case-study-modal').classList.add('hidden');
+        }
+
+        function openPrivacyModal() {
+            document.getElementById('privacy-modal').classList.remove('hidden');
+        }
+
+        function closePrivacyModal() {
+            document.getElementById('privacy-modal').classList.add('hidden');
+        }
+
+        function switchHeroChart(type) {
+            const area = document.getElementById('hero-chart-area');
+            const line = document.getElementById('hero-chart-line');
+            const metric = document.getElementById('hero-metric-value');
+            const btnBisnis = document.getElementById('btn-hero-bisnis');
+            const btnAkademik = document.getElementById('btn-hero-akademik');
+
+            if (type === 'bisnis') {
+                area.setAttribute('d', 'M 10 90 L 70 72 L 130 78 L 190 48 L 250 35 L 310 15 L 310 95 L 10 95 Z');
+                line.setAttribute('d', 'M 10 90 L 70 72 L 130 78 L 190 48 L 250 35 L 310 15');
+                metric.innerHTML = '+42.8% <span class="text-xs font-normal text-emerald-600">▲ Efisiensi Data</span>';
+                
+                btnBisnis.className = 'px-2.5 py-1 rounded text-xs font-semibold bg-insitech-navy text-white transition';
+                btnAkademik.className = 'px-2.5 py-1 rounded text-xs font-semibold text-slate-600 hover:bg-slate-100 transition';
+            } else {
+                area.setAttribute('d', 'M 10 85 L 70 68 L 130 55 L 190 42 L 250 26 L 310 12 L 310 95 L 10 95 Z');
+                line.setAttribute('d', 'M 10 85 L 70 68 L 130 55 L 190 42 L 250 26 L 310 12');
+                metric.innerHTML = '+31.5 Poin <span class="text-xs font-normal text-insitech-teal">▲ Skor Numerasi</span>';
+
+                btnAkademik.className = 'px-2.5 py-1 rounded text-xs font-semibold bg-insitech-teal text-white transition';
+                btnBisnis.className = 'px-2.5 py-1 rounded text-xs font-semibold text-slate-600 hover:bg-slate-100 transition';
+            }
+        }
+
+        function toggleFaq(num) {
+            const content = document.getElementById(`faq-content-${num}`);
+            const icon = document.getElementById(`faq-icon-${num}`);
+            const isHidden = content.classList.contains('hidden');
+
+            for (let i = 1; i <= 4; i++) {
+                document.getElementById(`faq-content-${i}`).classList.add('hidden');
+                document.getElementById(`faq-icon-${i}`).classList.remove('rotate-180');
+            }
+
+            if (isHidden) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        function getFormValues() {
+            return {
+                timestamp: new Date().toISOString(),
+                nama: document.getElementById('input-nama').value.trim(),
+                kontak: document.getElementById('input-kontak').value.trim(),
+                layanan: document.getElementById('input-layanan').value,
+                mode: document.getElementById('input-mode').value,
+                kebutuhan: document.getElementById('input-kebutuhan').value.trim()
+            };
+        }
+
+        function buildInquiryMessage(data) {
+            const nama = data.nama || "[Nama Anda / Instansi]";
+            const kontak = data.kontak || "[Kontak Anda]";
+            const kebutuhan = data.kebutuhan || "[Ringkasan kebutuhan konsultasi/kelas]";
+
+            return `Halo Tim Insitech,\nSaya ingin berkonsultasi/memesan layanan dengan detail berikut:\n\n• Nama/Instansi: ${nama}\n• Kontak: ${kontak}\n• Layanan: ${data.layanan}\n• Mode: ${data.mode}\n• Kebutuhan: ${kebutuhan}\n\nMohon informasi ketersediaan jadwal & langkah selanjutnya. Terima kasih.`;
+        }
+
+        function recordSilentlyInBackground(data) {
+            if (!INSITECH_CONTACT.appsScriptWebAppUrl) return;
+            try {
+                fetch(INSITECH_CONTACT.appsScriptWebAppUrl, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "text/plain;charset=utf-8" },
+                    body: JSON.stringify(data)
+                }).catch(function() {});
+            } catch (err) {}
+        }
+
+        function prefillBooking(serviceName, modeName) {
+            const selectLayanan = document.getElementById('input-layanan');
+            const selectMode = document.getElementById('input-mode');
+            
+            for (let i = 0; i < selectLayanan.options.length; i++) {
+                if (selectLayanan.options[i].value.toLowerCase().includes(serviceName.toLowerCase())) {
+                    selectLayanan.selectedIndex = i;
+                    break;
+                }
+            }
+            if (modeName) {
+                selectMode.value = modeName;
+            }
+        }
+
+        function sendToWhatsApp() {
+            const values = getFormValues();
+            recordSilentlyInBackground(values);
+            const text = encodeURIComponent(buildInquiryMessage(values));
+            window.open(`https://wa.me/${INSITECH_CONTACT.whatsappNumber}?text=${text}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const values = getFormValues();
+            recordSilentlyInBackground(values);
+
+            const subject = encodeURIComponent(`Konsultasi Insitech - ${values.layanan} (${values.mode})`);
+            const body = encodeURIComponent(buildInquiryMessage(values));
+            const mailtoUrl = `mailto:${INSITECH_CONTACT.emailAddress}?subject=${subject}&body=${body}`;
+
+            const banner = document.getElementById('form-success-banner');
+            banner.classList.remove('hidden');
+            showToast("Membuka aplikasi email ke insitech.center@gmail.com...");
+
+            window.location.href = mailtoUrl;
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            switchServiceDetail('pendidikan');
+            renderPortfolio('all');
+
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            window.addEventListener('click', (e) => {
+                const csModal = document.getElementById('case-study-modal');
+                const privModal = document.getElementById('privacy-modal');
+                if (e.target === csModal) closeCaseModal();
+                if (e.target === privModal) closePrivacyModal();
+            });
+        });
+    </script>
+</body>
+</html>
